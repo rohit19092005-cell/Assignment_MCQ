@@ -1,0 +1,75 @@
+/* Custom CSS for a clean, modern, and professional look */
+
+body {
+    background-color: #f0f2f5; /* Very light background */
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+#quiz-container {
+    max-width: 768px; /* Standard tablet width for better focus */
+}
+
+/* Enhancing the Card Header */
+.card-header {
+    background-color: #0d6efd !important; /* Primary blue color */
+    color: white;
+    font-size: 1.5rem;
+}
+
+/* Custom styles for the options */
+.option-label {
+    display: block;
+    padding: 12px 18px;
+    margin-bottom: 12px;
+    border: 2px solid #ccc; /* Clear border */
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background-color: white;
+}
+
+.option-label:hover {
+    background-color: #e9f0ff; /* Light blue hover */
+    border-color: #0d6efd;
+}
+
+/* Visual feedback for selected option (FIXED) */
+.option-label.selected {
+    background-color: #d1e7dd; /* Light green */
+    border-color: #198754; /* Success green border */
+    font-weight: 500;
+}
+
+/* Hiding the default radio button while keeping it functional */
+.option-label input[type="radio"] {
+    /* Hide radio button completely, user clicks the label */
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+/* Score Summary Box Style */
+#score-summary {
+    border: 1px solid #dee2e6;
+}
+
+#score-summary p {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    padding: 5px 0;
+}
+
+/* Responsive adjustments for button layout on small screens */
+@media (max-width: 576px) {
+    .d-flex.justify-content-between > div {
+        /* Force Next/Submit buttons to full width stack on small screens */
+        display: flex;
+        width: 100%;
+        margin-top: 10px !important;
+    }
+    .d-flex.justify-content-between button {
+        width: 50%;
+    }
+}
